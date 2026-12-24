@@ -97,4 +97,9 @@ public partial class MainWindow : Window
         BrandBox.Clear(); ModelBox.Clear(); PlateBox.Clear();
         HpBox.Clear(); MileageBox.Clear();
     }
+
+    private void BrandBox_TextChanged(object sender, System.Windows.Controls.TextChangedEventArgs e)
+    {
+
+    }
 }

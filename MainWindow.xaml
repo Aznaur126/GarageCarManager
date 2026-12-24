@@ -10,12 +10,27 @@
         </Grid.RowDefinitions>
 
         <StackPanel Orientation="Horizontal" Grid.Row="0" Margin="0,0,0,10">
-            <TextBox x:Name="BrandBox" Width="100" Margin="0,0,5,0" ToolTip="Марка"/>
-            <TextBox x:Name="ModelBox" Width="100" Margin="0,0,5,0" ToolTip="Модель"/>
-            <TextBox x:Name="PlateBox" Width="100" Margin="0,0,5,0" ToolTip="Госномер"/>
-            <TextBox x:Name="HpBox" Width="60" Margin="0,0,5,0" ToolTip="Мощность (л.с.)"/>
-            <TextBox x:Name="MileageBox" Width="80" Margin="0,0,5,0" ToolTip="Пробег (км)"/>
-            <Button Content="Добавить" Click="AddCar_Click" Padding="10,2"/>
+            <StackPanel Margin="0,0,8,0">
+                <TextBlock Text="Марка" FontSize="11" Foreground="Gray"/>
+                <TextBox x:Name="BrandBox" Width="100" ToolTip="Марка"/>
+            </StackPanel>
+            <StackPanel Margin="0,0,8,0">
+                <TextBlock Text="Модель" FontSize="11" Foreground="Gray"/>
+                <TextBox x:Name="ModelBox" Width="100" ToolTip="Модель"/>
+            </StackPanel>
+            <StackPanel Margin="0,0,8,0">
+                <TextBlock Text="Госномер" FontSize="11" Foreground="Gray"/>
+                <TextBox x:Name="PlateBox" Width="100" ToolTip="Госномер"/>
+            </StackPanel>
+            <StackPanel Margin="0,0,8,0">
+                <TextBlock Text="Мощность, л.с." FontSize="11" Foreground="Gray"/>
+                <TextBox x:Name="HpBox" Width="70" ToolTip="Мощность (л.с.)"/>
+            </StackPanel>
+            <StackPanel Margin="0,0,8,0">
+                <TextBlock Text="Пробег, км" FontSize="11" Foreground="Gray"/>
+                <TextBox x:Name="MileageBox" Width="80" ToolTip="Пробег (км)"/>
+            </StackPanel>
+            <Button Content="Добавить" Click="AddCar_Click" Padding="10,2" VerticalAlignment="Bottom" Height="24"/>
         </StackPanel>
 
         <DataGrid x:Name="CarsGrid" Grid.Row="1" AutoGenerateColumns="False"
