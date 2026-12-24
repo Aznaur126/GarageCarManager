@@ -11,9 +11,12 @@ public partial class MainWindow : Window
 
     public MainWindow()
     {
+
         InitializeComponent();
         _cars = new ObservableCollection<Car>(CarStorage.Load());
         RefreshGrid();
+        Loaded += (s, e) => BrandBox.Focus();
+    
     }
 
     private void RefreshGrid()
@@ -96,6 +99,8 @@ public partial class MainWindow : Window
     {
         BrandBox.Clear(); ModelBox.Clear(); PlateBox.Clear();
         HpBox.Clear(); MileageBox.Clear();
+        BrandBox.Focus();
+
     }
 
     private void BrandBox_TextChanged(object sender, System.Windows.Controls.TextChangedEventArgs e)

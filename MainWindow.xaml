@@ -30,7 +30,8 @@
                 <TextBlock Text="Пробег, км" FontSize="11" Foreground="Gray"/>
                 <TextBox x:Name="MileageBox" Width="80" ToolTip="Пробег (км)"/>
             </StackPanel>
-            <Button Content="Добавить" Click="AddCar_Click" Padding="10,2" VerticalAlignment="Bottom" Height="24"/>
+            <Button Content="Добавить" Click="AddCar_Click" Padding="10,2"
+        VerticalAlignment="Bottom" Height="24" IsDefault="True"/>
         </StackPanel>
 
         <DataGrid x:Name="CarsGrid" Grid.Row="1" AutoGenerateColumns="False"
