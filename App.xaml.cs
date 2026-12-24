@@ -1,14 +1,24 @@
-﻿using System.Configuration;
-using System.Data;
-using System.Windows;
+﻿using System.Windows;
 
-namespace GarageCarManager
+namespace GarageCarManager;
+
+public partial class App : Application
 {
-    /// <summary>
-    /// Interaction logic for App.xaml
-    /// </summary>
-    public partial class App : Application
+    protected override void OnStartup(StartupEventArgs e)
     {
-    }
+        base.OnStartup(e);
 
+        var login = new LoginWindow();
+        var result = login.ShowDialog();
+
+        if (result == true)
+        {
+            var main = new MainWindow();
+            main.Show();
+        }
+        else
+        {
+            Shutdown();
+        }
+    }
 }
